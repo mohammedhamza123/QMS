@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# SQLite / local runtime
+*.db
+*.db-journal
+backend/qms.db
+backend/media/
+
+# Firebase service account (private) — never commit
+firbase/qmsq-*.json
+**/serviceAccount*.json
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/**/doc/api/
+mobile/**/ios/Flutter/.last_build_id
+mobile/*.iml
+mobile/.idea/
+
+# Android / IDE
+*.iml
+.idea/
+.vscode/
+*.class
+*.log
+*.swp
+.DS_Store
+
+# Cursor / local agent
+.cursor/
+
+# Large presentation / media binaries (keep sources in docs/)
+*.mp4
+*.mp3
+*.pptx
+*.docx
+!~/docs/**
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Extra build / generated noise
+mobile/**/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+ *.bkp
+*.dtmp
+
