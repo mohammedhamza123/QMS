@@ -1,0 +1,245 @@
+<mxfile host="Electron">
+  <diagram id="qms-class" name="مخطط الأصناف">
+    <mxGraphModel dx="2423" dy="1871" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1280" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n3" parent="1" style="text;html=1;align=center;fontFamily=Segoe UI;fontStyle=1;fontSize=22;fontColor=#1a1a1a;" value="مخطط الأصناف — نظام إدارة الطوابير الإلكتروني الموحد" vertex="1">
+          <mxGeometry height="30" width="1760" x="40" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=0;dashed=1;dashPattern=6 4;fillColor=#F7F9FB;strokeColor=#C5D0DA;verticalAlign=top;align=right;spacingTop=8;spacingRight=12;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#314354;" value="المستخدم والإشعارات" vertex="1">
+          <mxGeometry height="910" width="440" x="24" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=0;dashed=1;dashPattern=6 4;fillColor=#FBF8FC;strokeColor=#DDD0E4;verticalAlign=top;align=right;spacingTop=8;spacingRight=12;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#5C4468;" value="المؤسسة" vertex="1">
+          <mxGeometry height="910" width="390" x="484" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=0;dashed=1;dashPattern=6 4;fillColor=#FDFBF4;strokeColor=#E6D7A8;verticalAlign=top;align=right;spacingTop=8;spacingRight=12;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#7A6230;" value="الطابور" vertex="1">
+          <mxGeometry height="910" width="860" x="894" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#314354;" value="&lt;div style=&quot;background:#E7EEF3;border-bottom:1.5px solid #314354;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;المستخدم&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ المعرّف: عدد صحيح {مفتاح}&lt;br&gt;+ الاسم الكامل: نص&lt;br&gt;+ الهاتف: نص {فريد}&lt;br&gt;+ الدور: دور المستخدم&lt;br&gt;+ نشط: منطقي&lt;br&gt;+ المؤسسة: عدد صحيح [0..1]&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #314354;&quot;&gt;+ تسجيل()&lt;br&gt;+ دخول()&lt;br&gt;+ تعديل الملف()&lt;br&gt;+ تغيير كلمة المرور()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="390" x="50" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#7A5B86;" value="&lt;div style=&quot;background:#F4EEF7;border-bottom:1.5px solid #7A5B86;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;المؤسسة&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ المعرّف: عدد صحيح {مفتاح}&lt;br&gt;+ الاسم: نص {فريد}&lt;br&gt;+ التصنيف: تصنيف المؤسسة&lt;br&gt;+ وقت الفتح: وقت&lt;br&gt;+ وقت الإغلاق: وقت&lt;br&gt;+ نشطة: منطقي&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #7A5B86;&quot;&gt;+ إنشاء()&lt;br&gt;+ تعديل()&lt;br&gt;+ تحديد ساعات العمل()&lt;br&gt;+ حذف()&lt;br&gt;+ تقرير الأداء()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="350" x="504" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#A6842E;" value="&lt;div style=&quot;background:#FBF6E4;border-bottom:1.5px solid #A6842E;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;نوع الخدمة&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ المعرّف: عدد صحيح {مفتاح}&lt;br&gt;+ الاسم: نص&lt;br&gt;+ زمن الخدمة بالدقائق: عدد صحيح&lt;br&gt;+ حالة الطابور: حالة الطابور&lt;br&gt;+ السعة: عدد صحيح [0..1]&lt;br&gt;+ نشط: منطقي&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #A6842E;&quot;&gt;+ إنشاء()&lt;br&gt;+ تعديل()&lt;br&gt;+ حذف()&lt;br&gt;+ استدعاء التالي()&lt;br&gt;+ إبلاغ عن تأخير()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="380" x="920" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#A6842E;" value="&lt;div style=&quot;background:#FBF6E4;border-bottom:1.5px solid #A6842E;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;التذكرة&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ المعرّف: عدد صحيح {مفتاح}&lt;br&gt;+ رقم التذكرة: عدد صحيح&lt;br&gt;+ الحالة: حالة التذكرة&lt;br&gt;+ تاريخ الخدمة: تاريخ&lt;br&gt;+ الموظف الذي يخدم: عدد صحيح [0..1]&lt;br&gt;+ وقت الاستدعاء: تاريخ ووقت [0..1]&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #A6842E;&quot;&gt;+ انضمام()&lt;br&gt;+ إلغاء()&lt;br&gt;+ إنهاء()&lt;br&gt;+ تخطي()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="360" x="1360" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#C47B2B;" value="&lt;div style=&quot;background:#FFF4E8;border-bottom:1.5px solid #C47B2B;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;الجهاز&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ رمز الإشعار: نص {فريد}&lt;br&gt;+ المنصة: منصة الجهاز&lt;br&gt;+ نشط: منطقي&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #C47B2B;&quot;&gt;+ تسجيل()&lt;br&gt;+ إلغاء التسجيل()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="190" x="50" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#C47B2B;" value="&lt;div style=&quot;background:#FFF4E8;border-bottom:1.5px solid #C47B2B;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;سجل الإشعار&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ العنوان: نص&lt;br&gt;+ الحدث: نص&lt;br&gt;+ تم التسليم: منطقي&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #C47B2B;&quot;&gt;+ إشعار الدور()&lt;br&gt;+ إشعار الاقتراب()&lt;br&gt;+ إشعار التأخير()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="190" x="250" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#8A8478;" value="&lt;div style=&quot;background:#F4F1EA;border-bottom:1.5px solid #8A8478;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;سجل العمليات&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ اسم المنفّذ: نص&lt;br&gt;+ الإجراء: نص&lt;br&gt;+ الملخص: نص&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #8A8478;&quot;&gt;+ تسجيل()&lt;br&gt;+ عرض()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="390" x="50" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#7A5B86;" value="&lt;div style=&quot;background:#F4EEF7;border-bottom:1.5px solid #7A5B86;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;إعلان المؤسسة&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ العنوان: نص&lt;br&gt;+ النوع: نوع الإعلان&lt;br&gt;+ مثبّت: منطقي&lt;br&gt;+ ظاهر: منطقي&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #7A5B86;&quot;&gt;+ نشر()&lt;br&gt;+ تعديل()&lt;br&gt;+ حذف()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="350" x="504" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#5E8A48;" value="&lt;div style=&quot;background:#E7F5E4;border-bottom:1.5px solid #5E8A48;padding:8px 6px;font-weight:700;font-size:15px;&quot;&gt;تعيين الموظف&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:7px 10px 6px;font-size:12px;line-height:1.55;&quot;&gt;+ الموظف: عدد صحيح {أجنبي}&lt;br&gt;+ نوع الخدمة: عدد صحيح {أجنبي}&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:ltr;padding:6px 10px 8px;font-size:12px;line-height:1.55;border-top:1px solid #5E8A48;&quot;&gt;+ تعيين()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="380" x="920" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;دور المستخدم&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;مواطن&lt;br&gt;موظف&lt;br&gt;مدير مؤسسة&lt;br&gt;إدارة مركزية&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="200" x="50" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;حالة التذكرة&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;في الانتظار&lt;br&gt;تم الاستدعاء&lt;br&gt;جاري الخدمة&lt;br&gt;انتهت&lt;br&gt;تم التخطي&lt;br&gt;ملغاة&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168" width="200" x="270" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;تصنيف المؤسسة&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;بلدية&lt;br&gt;بنك&lt;br&gt;مستشفى&lt;br&gt;اتصالات&lt;br&gt;حكومي&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="200" x="490" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;حالة الطابور&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;مفتوح&lt;br&gt;متوقف&lt;br&gt;مغلق&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="200" x="710" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;نوع الإعلان&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;عرض&lt;br&gt;تنبيه&lt;br&gt;إغلاق&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="200" x="930" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=0;fontFamily=Segoe UI;strokeWidth=1.25;fillColor=#ffffff;strokeColor=#8A8478;dashed=1;" value="&lt;div style=&quot;background:#F7F6F3;border-bottom:1px solid #8A8478;padding:6px;font-weight:700;font-size:13px;direction:rtl;&quot;&gt;منصة الجهاز&lt;div style=&quot;font-weight:400;font-size:11px;color:#666;&quot;&gt;«تعداد»&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:right;direction:rtl;padding:6px 10px;font-size:12px;line-height:1.45;&quot;&gt;أندرويد&lt;br&gt;آيفون&lt;br&gt;ويب&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="200" x="1150" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;verticalAlign=top;spacing=8;fontFamily=Segoe UI;fontSize=12;fillColor=#ffffff;strokeColor=#D0D0D0;" value="1 إلزامي واحد&lt;br&gt;0..1 اختياري&lt;br&gt;0..* متعدد&lt;br&gt;الخط المتقطع: الموظف الذي يخدم التذكرة&lt;br&gt;كل الكيانات تحمل تاريخ الإنشاء وتاريخ التعديل" vertex="1">
+          <mxGeometry height="130" width="340" x="1380" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" edge="1" parent="1" source="n8" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.32;entryX=1;entryY=0.32;" target="n7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" connectable="0" parent="n23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n25" connectable="0" parent="n23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n26" connectable="0" parent="n23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="الأعضاء" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n27" edge="1" parent="1" source="n8" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.32;entryX=0;entryY=0.32;" target="n9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" connectable="0" parent="n27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n29" connectable="0" parent="n27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n30" connectable="0" parent="n27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="الخدمات" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n31" edge="1" parent="1" source="n9" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.32;entryX=0;entryY=0.32;" target="n10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" connectable="0" parent="n31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n33" connectable="0" parent="n31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.82" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n34" connectable="0" parent="n31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="التذاكر" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n35" edge="1" parent="1" source="n7" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0.7;exitY=1;entryX=0.3;entryY=1;" target="n10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="420" />
+              <mxPoint x="1468" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n36" connectable="0" parent="n35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.86" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n37" connectable="0" parent="n35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.86" as="geometry">
+            <mxPoint y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n38" connectable="0" parent="n35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="صاحب التذكرة" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n39" edge="1" parent="1" source="n7" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=7 4;strokeColor=#8A8478;exitX=0.9;exitY=1;entryX=0.7;entryY=1;" target="n10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="444" />
+              <mxPoint x="1612" y="444" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n40" connectable="0" parent="n39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.86" as="geometry">
+            <mxPoint y="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n41" connectable="0" parent="n39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.86" as="geometry">
+            <mxPoint y="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n42" connectable="0" parent="n39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="يخدمها" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n43" edge="1" parent="1" source="n7" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0.22;exitY=1;entryX=0.5;entryY=0;" target="n11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n44" connectable="0" parent="n43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.7" as="geometry">
+            <mxPoint x="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n45" connectable="0" parent="n43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n46" edge="1" parent="1" source="n7" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0.72;exitY=1;entryX=0.5;entryY=0;" target="n12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n47" connectable="0" parent="n46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.7" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n48" connectable="0" parent="n46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.7" as="geometry">
+            <mxPoint x="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n49" edge="1" parent="1" source="n7" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;entryX=0;entryY=0.5;" target="n13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="36" y="400" />
+              <mxPoint x="36" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n50" connectable="0" parent="n49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint x="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n51" connectable="0" parent="n49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n52" connectable="0" parent="n49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="المنفّذ" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n53" edge="1" parent="1" source="n8" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n54" connectable="0" parent="n53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n55" connectable="0" parent="n53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n56" edge="1" parent="1" source="n9" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#314354;jumpStyle=arc;jumpSize=8;fontFamily=Segoe UI;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n57" connectable="0" parent="n56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n58" connectable="0" parent="n56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Segoe UI;fontSize=11;fontColor=#243040;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

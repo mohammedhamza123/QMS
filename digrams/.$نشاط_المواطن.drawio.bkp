@@ -1,0 +1,182 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="نشاط المواطن" name="نشاط المواطن">
+    <mxGraphModel dx="2303" dy="1288" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n2" parent="1" style="text;html=1;align=center;fontFamily=Segoe UI;fontStyle=1;fontSize=20;fontColor=#1a1a1a;" value="نشاط المواطن" vertex="1">
+          <mxGeometry height="32" width="1120" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C4A035;strokeColor=#C4A035;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="545" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="تسجيل الدخول" vertex="1">
+          <mxGeometry height="56" width="260" x="430" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontStyle=1;fontSize=14;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="بيانات صحيحة&#xa;والحساب نشط؟" vertex="1">
+          <mxGeometry height="90" width="210" x="455" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="استعراض المؤسسات&#xa;واختيار الخدمة" vertex="1">
+          <mxGeometry height="64" width="290" x="415" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontStyle=1;fontSize=14;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="لديك دور نشط؟" vertex="1">
+          <mxGeometry height="90" width="210" x="455" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="عرض التذكرة&#xa;والترتيب الحالي" vertex="1">
+          <mxGeometry height="64" width="250" x="30" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontStyle=1;fontSize=14;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="الطابور يقبل&#xa;الانضمام؟" vertex="1">
+          <mxGeometry height="100" width="230" x="800" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="عرض سبب الرفض" vertex="1">
+          <mxGeometry height="52" width="200" x="815" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="إصدار رقم التذكرة" vertex="1">
+          <mxGeometry height="56" width="260" x="430" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="عرض الترتيب&#xa;والوقت المتوقع" vertex="1">
+          <mxGeometry height="64" width="290" x="415" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="متابعة الترتيب والوقت لحظياً" vertex="1">
+          <mxGeometry height="52" width="320" x="400" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontStyle=1;fontSize=14;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="إلغاء الانتظار؟" vertex="1">
+          <mxGeometry height="90" width="210" x="455" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="إلغاء التذكرة&#xa;وتحديث الطابور" vertex="1">
+          <mxGeometry height="64" width="250" x="30" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="البقاء حتى الاستدعاء" vertex="1">
+          <mxGeometry height="56" width="230" x="820" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontStyle=1;fontSize=14;fillColor=#FFF6D8;strokeColor=#C4A035;fontColor=#5C4810;" value="إنهاء الجلسة؟" vertex="1">
+          <mxGeometry height="90" width="210" x="455" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fontFamily=Segoe UI;fontStyle=1;fontSize=15;fillColor=#F1EFE8;strokeColor=#888780;fontColor=#444441;" value="تسجيل الخروج" vertex="1">
+          <mxGeometry height="48" width="180" x="470" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;double=1;fillColor=#C4A035;strokeColor=#C4A035;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="545" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" edge="1" parent="1" source="n4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#A32D2D;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n4" value="لا">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="225" />
+              <mxPoint x="360" y="225" />
+              <mxPoint x="360" y="126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n23" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#3B6D11;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#3B6D11;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n6" value="نعم">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#3B6D11;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#3B6D11;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n8" value="نعم">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="454" />
+              <mxPoint x="155" y="454" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n26" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#A32D2D;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n9" value="لا">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="454" />
+              <mxPoint x="915" y="454" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n27" edge="1" parent="1" source="n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#A32D2D;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n10" value="لا">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" edge="1" parent="1" source="n10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="666" />
+              <mxPoint x="1080" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n29" edge="1" parent="1" source="n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#3B6D11;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#3B6D11;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n11" value="نعم">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n30" edge="1" parent="1" source="n11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" edge="1" parent="1" source="n12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" edge="1" parent="1" source="n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="562" />
+              <mxPoint x="20" y="866" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n33" edge="1" parent="1" source="n13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n34" edge="1" parent="1" source="n14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#3B6D11;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#3B6D11;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n15" value="نعم">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="975" />
+              <mxPoint x="155" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n35" edge="1" parent="1" source="n14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#A32D2D;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n16" value="لا">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="975" />
+              <mxPoint x="935" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n36" edge="1" parent="1" source="n15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="155" y="1170" />
+              <mxPoint x="455" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n37" edge="1" parent="1" source="n16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#C4A035;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="935" y="1170" />
+              <mxPoint x="665" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n38" edge="1" parent="1" source="n17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#3B6D11;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#3B6D11;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n18" value="نعم">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n39" edge="1" parent="1" source="n17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#A32D2D;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#A32D2D;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n6" value="لا">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="1245" />
+              <mxPoint x="1120" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n40" edge="1" parent="1" source="n18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#888780;fontFamily=Segoe UI;fontStyle=1;fontSize=13;fontColor=#333333;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="n19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
