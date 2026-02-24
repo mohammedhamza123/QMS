@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 860" width="1420" height="860" role="img" aria-label="مخطط كيانات نظام الطوابير">
+  <rect width="1420" height="860" fill="#ffffff"/>
+  <text x="36" y="40" text-anchor="end" direction="rtl" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="22" font-weight="700" fill="#111827">مخطط كيانات نظام الطوابير</text>
+  <text x="36" y="64" text-anchor="end" direction="rtl" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="14" fill="#4B5563">لون الخط يطابق الكيان الذي يخرج منه، والنقطة جهة الخروج</text>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path stroke="#BE185D" d="M172 194 L172 242"/>
+    <path stroke="#CA8A04" d="M430 194 L430 242"/>
+    <path stroke="#9A3412" d="M772 194 L772 214 L520 214 L520 242"/>
+    <path stroke="#0E7490" d="M1130 194 L1130 242"/>
+    <path stroke="#15803D" d="M552 300 L980 300"/>
+    <path stroke="#6D28D9" d="M172 414 L172 358"/>
+    <path stroke="#6D28D9" d="M312 488 L360 488"/>
+    <path stroke="#C2410C" d="M680 430 L680 400 L1130 400 L1130 370"/>
+    <path stroke="#B91C1C" d="M560 546 L560 610"/>
+    <path stroke="#B91C1C" d="M340 700 L10 700 L10 384 L110 384 L110 358"/>
+    <path stroke="#B91C1C" d="M340 760 L22 760 L22 366 L150 366 L150 358"/>
+    <path stroke="#B91C1C" d="M760 720 L1368 720 L1368 300 L1280 300"/>
+  </g>
+
+  <text x="170" y="688" text-anchor="middle" direction="rtl" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="13" fill="#B91C1C">مواطن</text>
+  <text x="170" y="748" text-anchor="middle" direction="rtl" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="13" fill="#B91C1C">الموظف</text>
+
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif">
+    <g>
+      <rect x="32" y="78" width="280" height="116" rx="10" fill="#FDF2F8" stroke="#BE185D" stroke-width="1.5"/>
+      <rect x="32" y="78" width="280" height="36" rx="10" fill="#BE185D"/>
+      <rect x="32" y="100" width="280" height="14" fill="#BE185D"/>
+      <text x="296" y="102" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">الأجهزة</text>
+      <text x="296" y="140" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="296" y="166" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المستخدم</text>
+    </g>
+    <g>
+      <rect x="332" y="78" width="300" height="116" rx="10" fill="#FFFBEB" stroke="#CA8A04" stroke-width="1.5"/>
+      <rect x="332" y="78" width="300" height="36" rx="10" fill="#CA8A04"/>
+      <rect x="332" y="100" width="300" height="14" fill="#CA8A04"/>
+      <text x="616" y="102" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">سجل الإشعارات</text>
+      <text x="616" y="140" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="616" y="166" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المستخدم</text>
+    </g>
+    <g>
+      <rect x="652" y="78" width="240" height="116" rx="10" fill="#FFF7ED" stroke="#9A3412" stroke-width="1.5"/>
+      <rect x="652" y="78" width="240" height="36" rx="10" fill="#9A3412"/>
+      <rect x="652" y="100" width="240" height="14" fill="#9A3412"/>
+      <text x="876" y="102" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">سجل التدقيق</text>
+      <text x="876" y="140" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="876" y="166" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المنفّذ</text>
+    </g>
+    <g>
+      <rect x="980" y="78" width="300" height="116" rx="10" fill="#ECFEFF" stroke="#0E7490" stroke-width="1.5"/>
+      <rect x="980" y="78" width="300" height="36" rx="10" fill="#0E7490"/>
+      <rect x="980" y="100" width="300" height="14" fill="#0E7490"/>
+      <text x="1264" y="102" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">إعلانات المؤسسة</text>
+      <text x="1264" y="140" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="1264" y="166" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المؤسسة</text>
+    </g>
+    <g>
+      <rect x="32" y="242" width="520" height="116" rx="10" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+      <rect x="32" y="242" width="520" height="36" rx="10" fill="#15803D"/>
+      <rect x="32" y="264" width="520" height="14" fill="#15803D"/>
+      <text x="536" y="266" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">المستخدمون</text>
+      <text x="536" y="304" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="536" y="330" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المؤسسة</text>
+    </g>
+    <g>
+      <rect x="980" y="242" width="300" height="128" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+      <rect x="980" y="242" width="300" height="36" rx="10" fill="#1D4ED8"/>
+      <rect x="980" y="264" width="300" height="14" fill="#1D4ED8"/>
+      <text x="1264" y="266" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">المؤسسات</text>
+      <text x="1264" y="304" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="1264" y="334" text-anchor="end" direction="rtl" font-size="13" fill="#1D4ED8">بلا خط خارج</text>
+    </g>
+    <g>
+      <rect x="32" y="414" width="280" height="148" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+      <rect x="32" y="414" width="280" height="36" rx="10" fill="#6D28D9"/>
+      <rect x="32" y="436" width="280" height="14" fill="#6D28D9"/>
+      <text x="296" y="438" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">تعيينات الموظفين</text>
+      <text x="296" y="476" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="296" y="502" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">الموظف</text>
+      <text x="296" y="528" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">الخدمة</text>
+    </g>
+    <g>
+      <rect x="360" y="430" width="360" height="116" rx="10" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.5"/>
+      <rect x="360" y="430" width="360" height="36" rx="10" fill="#C2410C"/>
+      <rect x="360" y="452" width="360" height="14" fill="#C2410C"/>
+      <text x="704" y="454" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">أنواع الخدمات</text>
+      <text x="704" y="492" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="704" y="518" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المؤسسة</text>
+    </g>
+    <g>
+      <rect x="340" y="610" width="420" height="200" rx="10" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+      <rect x="340" y="610" width="420" height="36" rx="10" fill="#B91C1C"/>
+      <rect x="340" y="632" width="420" height="14" fill="#B91C1C"/>
+      <text x="744" y="634" text-anchor="end" direction="rtl" font-size="16" font-weight="700" fill="#ffffff">التذاكر</text>
+      <text x="744" y="672" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المعرف</text>
+      <text x="744" y="698" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">الخدمة</text>
+      <text x="744" y="724" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المؤسسة</text>
+      <text x="744" y="750" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">المواطن</text>
+      <text x="744" y="776" text-anchor="end" direction="rtl" font-size="14" fill="#1F2937">الموظف</text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="172" cy="194" r="5" fill="#BE185D"/>
+    <circle cx="430" cy="194" r="5" fill="#CA8A04"/>
+    <circle cx="772" cy="194" r="5" fill="#9A3412"/>
+    <circle cx="1130" cy="194" r="5" fill="#0E7490"/>
+    <circle cx="552" cy="300" r="5" fill="#15803D"/>
+    <circle cx="172" cy="414" r="5" fill="#6D28D9"/>
+    <circle cx="312" cy="488" r="5" fill="#6D28D9"/>
+    <circle cx="680" cy="430" r="5" fill="#C2410C"/>
+    <circle cx="560" cy="610" r="5" fill="#B91C1C"/>
+    <circle cx="340" cy="700" r="5" fill="#B91C1C"/>
+    <circle cx="340" cy="760" r="5" fill="#B91C1C"/>
+    <circle cx="760" cy="720" r="5" fill="#B91C1C"/>
+  </g>
+</svg>
