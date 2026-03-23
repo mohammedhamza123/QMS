@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392176149385",
+    "project_id": "qmsq-71d6f",
+    "storage_bucket": "qmsq-71d6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392176149385:android:d94d6231ff86b091987758",
+        "android_client_info": {
+          "package_name": "com.qms.qms"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJdDT3Mwzj3NcoTnoGFwD74BZM3zpQNtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
